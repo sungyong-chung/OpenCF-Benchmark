@@ -1,0 +1,6 @@
+{
+  "description": "Six residual-quantile samples around a gradient boosted estimate of cumulative follower speed change. Position is trapezoidally integrated. No hidden labels are used.",
+  "assumptions": "10 Hz. The complete leader trajectory is available. The gap adjustment uses this future leader path. It is an offline forecast, not a causal driving controller.",
+  "calibration": "OpenCF train.csv. Seed 612 splits regular-grid pairs into 29,030 for fitting, 1,000 for residual quantiles and 2,000 for independent diagnostics. No test follower targets used.",
+  "paper_link": ""
+}
